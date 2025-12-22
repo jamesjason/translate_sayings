@@ -282,7 +282,7 @@ GEM
     omniauth-rails_csrf_protection (2.0.0)
       actionpack (>= 4.2)
       omniauth (~> 2.0)
-    openai (0.37.0)
+    openai (0.42.0)
       base64
       connection_pool
     orm_adapter (0.5.0)
